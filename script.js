@@ -1,6 +1,18 @@
 // ====== CONTEÚDO (edite aqui) ======
 // Postagens: da mais recente para a mais antiga. Só a PRIMEIRA aparece em "Últimas notícias"; todas aparecem na Linha do tempo. A com feira:true também alimenta o texto da página Projetos.
 const postagens = [
+  {titulo:"Viagem pela história e cultura de Ouro Preto", data:"2026-12-04", tag:"Viagem escolar",
+   texto:["A viagem escolar para Ouro Preto foi uma experiência muito especial, cheia de descobertas, diversão e aprendizado. Durante o passeio, tivemos a oportunidade de conhecer lugares históricos, igrejas com pinturas e arquiteturas impressionantes, além de visitar uma antiga mina e aprender mais sobre a mineração.",
+          "Também conhecemos um pouco da cultura e da história da cidade, tornando o aprendizado ainda mais interessante. Além dos conhecimentos adquiridos, compartilhamos momentos de alegria e convivência com os colegas e professores.",
+          "Foi uma viagem inesquecível, que ficará guardada em nossas lembranças."],
+   video:["https://youtube.com/shorts/EbbmtU0Pi28","https://www.youtube.com/shorts/rSM7BQtYYIc"],
+   slidesTitulo:"Fotos da viagem",
+   slides:[
+     ["img/ouro-preto/foto-1.jpg", "Estudantes e professores posam em uma praça de pedras em Ouro Preto, com casarios coloniais e morros ao fundo, sob céu nublado."],
+     ["img/ouro-preto/foto-2.jpg", "Grupo de estudantes uniformizados e professores posa diante de um prédio de paredes brancas, com portas e janelas de moldura cor de vinho."],
+     ["img/ouro-preto/foto-3.jpg", "Teto de madeira de uma igreja com pintura barroca em tons de azul e vermelho, com anjos, nuvens e uma figura central."],
+     ["img/ouro-preto/foto-4.jpg", "Altar lavatório de pedra esculpida com anjos, ornamentos barrocos e inscrições em latim."],
+     ["img/ouro-preto/foto-5.jpg", "Escultura policromada de um guerreiro com armadura preta e dourada, lança erguida e escudo com uma cruz."]]},
   {titulo:"Palestra conscientiza alunos sobre os riscos do consumo de bebidas energéticas", data:"2026-11-23", tag:"Saúde",
    texto:"Foi realizada uma palestra sobre o uso excessivo de bebidas energéticas, com o objetivo de conscientizar os alunos sobre os riscos que essas bebidas podem causar à saúde. Durante a palestra, foram abordados os efeitos da cafeína e de outras substâncias presentes nos energéticos, que, quando consumidas em excesso, podem provocar insônia, ansiedade, aumento dos batimentos cardíacos e outros problemas de saúde. A palestra foi importante para informar os estudantes sobre a necessidade de ter hábitos saudáveis e evitar o consumo exagerado dessas bebidas, contribuindo para uma melhor qualidade de vida.",
    video:"https://youtu.be/yJLRMZ9ufOk?si=fLyUGP36pqhxQzN9"}, // link do YouTube (ex.: https://youtu.be/xxxx)
@@ -16,6 +28,11 @@ const postagens = [
   ],
   videoVertical:["img/mucane/visita-mucane.mp4","img/mucane/visita-mucane.jpg","Alguns momentos da visita, em movimento."],
   momento:["img/mucane/galeria/selfie-professores.jpg","Quatro integrantes da equipe sorrindo e fazendo sinal de positivo diante de uma parede rosa com fotografias.","Bom humor e muita troca ao longo do caminho."]},
+  {titulo:"Entrevista sobre a importância do saneamento básico", data:"2026-11-18", tag:"Saúde",
+   texto:["A entrevista faz parte de um trabalho realizado pelos alunos do 7º ano 2 sobre saneamento básico. Ela aconteceu no dia 18/11/2026, com o enfermeiro Maurício, da Unidade de Saúde de Padre Fialho.",
+          "O objetivo foi compreender como a unidade de saúde trabalha na informação e conscientização da população sobre a importância do saneamento básico. Durante a entrevista, os alunos fizeram perguntas sobre doenças causadas pela falta de saneamento, os riscos da água contaminada e a importância da higiene.",
+          "A atividade ajudou os alunos a entender melhor como o saneamento básico está relacionado à saúde e à qualidade de vida de toda a comunidade."],
+   video:"https://youtu.be/lH-5PcbclaI"},
   {titulo:"Dia do Diretor: um vídeo para celebrar e agradecer", data:"2026-11-13", tag:"Homenagem",
    texto:"Este vídeo foi elaborado especialmente em homenagem ao Dia dos Diretores, com o objetivo de demonstrar, de maneira divertida e descontraída, um pouco dos momentos vividos no ambiente escolar. Ao longo do vídeo, são apresentadas cenas engraçadas, brincadeiras e situações que arrancam risadas, mas que também representam o carinho, o respeito e a gratidão que temos por aqueles que fazem parte da nossa escola. Mais do que proporcionar diversão, o vídeo é uma forma de reconhecer a importância dos diretores, que estão sempre presentes, enfrentando desafios, orientando os alunos e contribuindo para que a escola seja um lugar cada vez melhor. Porque, por trás de cada escola, existem pessoas que fazem a diferença. E hoje é dia de celebrar e agradecer por tudo isso!",
    video:"https://youtu.be/oUQxmhg0YsU?si=2AfzGl-wP7vOcuZj" // cole aqui o link do YouTube (ex.: https://youtu.be/xxxx) ou o caminho de um arquivo (ex.: img/dia-do-diretor.mp4)
@@ -37,6 +54,18 @@ const postagens = [
      ["img/desfile-7-setembro/foto-3.jpg", "Alunas da banda marcial desfilam com instrumentos de percussão; ao fundo, a rua e os demais estudantes."],
      ["img/desfile-7-setembro/foto-4.jpg", "Estudantes enfileirados ao longo da rua molhada, com a bandeira do Brasil à esquerda e o público assistindo em primeiro plano."],
      ["img/desfile-7-setembro/foto-5.jpg", "Banda marcial com tambores e pratos desfilando diante do público, na rua de paralelepípedos."]]},
+  {titulo:"Feira de Robótica 2026", data:"2026-06-19", tag:"Robótica",
+   texto:"No dia 19 de junho de 2026, os alunos apresentaram seus projetos na Feira de Robótica da escola. Veja abaixo alguns registros desse dia.", // TEXTO PROVISÓRIO: troque pelo texto oficial da publicação
+   slidesTitulo:"Fotos da feira",
+   slides:[
+     ["img/feira-2026/foto-1.jpg", "Montagem com três fotos: visitantes e alunos observam uma casinha feita de palitos de sorvete sobre um gramado, ao lado de um cartaz do projeto Agro IA."],
+     ["img/feira-2026/foto-2.jpg", "Casinha de palitos de sorvete com cerca, canteiro de verduras e gramado, sobre uma mesa com toalha preta; ao lado, um caderno com o título \"Agro IA\"."],
+     ["img/feira-2026/foto-3.jpg", "Montagem com três fotos de um vaso de orquídea sobre a mesa verde, com um notebook ao lado e alunas ao fundo."],
+     ["img/feira-2026/foto-4.jpg", "Vaso de orquídea sobre uma mesa verde, com um notebook ao lado e alunos ao fundo."],
+     ["img/feira-2026/foto-5.jpg", "Montagem com três fotos: alunos de camiseta azul-marinho ao lado de canteiros com hortaliças, notebook e um coelho de enfeite."],
+     ["img/feira-2026/foto-6.jpg", "Montagem com três fotos: alunos junto a um robô azul feito de caixas, com notebooks e lixeiras coloridas; em outra foto, estudantes montam circuitos eletrônicos."],
+     ["img/feira-2026/foto-7.jpg", "Montagem com três fotos: ligações elétricas em uma placa Arduino, alunos apresentando um projeto ao público e o protótipo Flowcontrol, um chuveiro em miniatura com reservatório, sensor de fluxo de água, sensor de corrente e mostradores de água, tempo e energia."],
+     ["img/feira-2026/foto-8.jpg", "Alunos apresentam o protótipo Flowcontrol para um grupo de estudantes que assiste, diante de murais da escola."]]},
   {titulo:"Feira de Robótica do Ano de 2025", data:"2025-06-07", tag:"Robótica", feira:true, // feira:true = texto de abertura e fecho aparecem também na página Projetos
   
    texto:"A Feira de Robótica realizada no ano de 2025 foi um momento de aprendizado, criatividade e inovação. O evento teve como objetivo apresentar projetos desenvolvidos pelos alunos, mostrando como a tecnologia pode ser utilizada para facilitar tarefas do cotidiano e solucionar diferentes problemas.",
@@ -90,6 +119,37 @@ const games = [
   //  texto:"Como se joga e o que os alunos aprenderam fazendo.",
   //  autores:"nome dos alunos ou da turma", link:""},
 ];
+// Página Informações: descrição do site, foto e equipe. Deixe "" para mostrar o aviso "em breve".
+// foto: caminho de uma imagem em img/ (ex.: "img/informacoes/equipe.jpg") | fotoAlt: descrição da foto para leitores de tela
+const infoSite = {
+  titulo:"Sobre este site",
+  texto:["<strong>EMTI – Ensino Médio em Tempo Integral</strong>","O EMTI oferece uma educação mais completa, unindo as matérias tradicionais a atividades complementares. Seu objetivo é ampliar os conhecimentos, desenvolver habilidades, incentivar a autonomia e preparar os estudantes para os desafios do futuro, tanto na vida pessoal quanto profissional."],   // um texto por parágrafo, ex.: ["Este site foi criado para ...", "Aqui você encontra ..."]
+  foto:"", fotoAlt:"", fotoLegenda:""
+};
+// Pessoas que trabalharam no site. Para incluir alguém, copie o bloco de exemplo, tire o // e preencha.
+// foto: opcional (sem foto aparecem as iniciais do nome) | fotoAlt: descrição da foto, se não for uma foto da pessoa | funcao: o que a pessoa fez, ex.: "Programação", "Textos", "Fotos"
+const equipe = [
+  {nome:"Caio Mendes de Souza", foto:"img/informacoes/caio.jpg",
+   texto:"Tenho 17 anos e sou uma pessoa tranquila, gosto de aproveitar meu tempo livre fazendo coisas que gosto. Às vezes, gosto de jogar bola, me divertir com os amigos e conhecer coisas novas. Também gosto de tecnologia e informática, principalmente programação. Sou uma pessoa que busca aprender coisas novas, melhorar minhas habilidades e construir um bom futuro."},
+  {nome:"João Victor", foto:"img/informacoes/joao-victor.jpg", fotoAlt:"Midas, personagem do Fortnite, usado por João Victor como foto",
+   texto:"Sou uma pessoa que gosta muito de aprender coisas novas e adquirir conhecimentos. Tenho interesse pelos estudos, pois acredito que a educação é importante para construir um futuro melhor. Nas horas vagas, gosto de jogar videogame, conhecer novos jogos e explorar o mundo dos games. Sou uma pessoa curiosa, gosto de tecnologia e estou sempre buscando aprender e desenvolver novas habilidades. Meu objetivo é crescer, conquistar meus sonhos e construir um futuro de sucesso."},
+  {nome:"Luis Fellipe", foto:"img/informacoes/luis-fellipe.jpg",
+   texto:"Tenho 16 anos e sou uma pessoa alegre, divertida e que gosta de aproveitar os bons momentos da vida. Gosto muito de jogar bola, dar risadas e estar perto de pessoas que me fazem bem. Também gosto de trabalhar, conquistar meu próprio dinheiro e correr atrás dos meus objetivos. Sou uma pessoa que acredita que, com esforço, dedicação e determinação, podemos conquistar aquilo que desejamos. Meu objetivo é crescer, aprender coisas novas e construir um futuro melhor para mim."},
+  {nome:"Estefanny", foto:"img/informacoes/estefanny.jpg",
+   texto:"Não nasci para ser igual a ninguém. Tenho minha própria essência, meu jeito de ver o mundo e uma história que só eu posso escrever. Minha diferença é o que me torna única."},
+  {nome:"Giselle", foto:"img/informacoes/giselle.jpg",
+   texto:"Sou feita de sonhos, criatividade e coragem. Tenho minha própria essência, um jeito único de enxergar o mundo e, mesmo sem saber exatamente onde vou chegar, nunca deixo de acreditar na pessoa incrível que estou me tornando."},
+  {nome:"Rhuan", foto:"img/informacoes/rhuan.jpg",
+   texto:"Tenho 16 anos e sou uma pessoa alegre, divertida e que gosta de fazer graça. Gosto de brincar, fazer os outros rirem e aproveitar os bons momentos. Sou descontraído, gosto de conversar e estou sempre tentando deixar o ambiente mais animado. 😎"},
+  {nome:"Maxmiliano", foto:"img/informacoes/maxmiliano.jpg",
+   texto:"Sou uma pessoa dedicada, esforçada e que gosta de correr atrás dos seus objetivos. Gosto muito de jogar futebol, trabalhar e aproveitar os bons momentos da vida. Sou alguém que gosta de aprender coisas novas, enfrentar desafios e buscar oportunidades para crescer. Tenho vontade de conquistar minhas coisas com meu próprio esforço, construir um futuro melhor e nunca desistir dos meus sonhos. Também gosto de conhecer pessoas, dar boas risadas e experimentar coisas novas. Sou uma pessoa que acredita que, com dedicação, força de vontade e persistência, posso chegar muito longe. 💪⚽"},
+  {nome:"Maria Eduarda", foto:"img/informacoes/maria-eduarda.jpg",
+   texto:"Sou uma pessoa determinada, criativa e curiosa. Gosto de aprender coisas novas, cuidar da minha aparência e deixar tudo com a minha personalidade. Tenho grandes planos para o futuro e procuro me dedicar aos estudos e aos meus objetivos. Também gosto de experimentar coisas novas e estou sempre buscando evoluir e descobrir mais sobre mim mesma."},
+  {nome:"Samyla", foto:"img/informacoes/samyla.jpg",
+   texto:"Sou uma pessoa curiosa, criativa, dedicada e sonhadora. Gosto de aprender coisas novas, descobrir minhas habilidades e transformar ideias em realidade. Sou esforçada, gosto de fazer tudo do meu jeito e estou sempre buscando melhorar e conquistar meus objetivos. 💗"},
+  // {nome:"Nome da pessoa", funcao:"O que fez no site", turma:"3º Ano EMTI", foto:"img/informacoes/nome.jpg",
+  //  texto:"Descrição curta: o que a pessoa fez e aprendeu no projeto."},
+];
 // ===================================
 
 const MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
@@ -98,14 +158,16 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 // ===== Menu e rodapé (editar aqui vale para todas as páginas) =====
-// barra:true = aparece no menu de baixo do celular (use no máximo 5)
+// barra:true = aparece no menu de baixo do celular (use no máximo 6)
 const ICONES = {"inicio": "<path d=\"M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z\"/>", "eventos": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4\"/>", "linha": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/>", "projetos": "<path d=\"M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z\"/>", "escola": "<path d=\"M3 10l9-6 9 6\"/><path d=\"M5 10v9M19 10v9M9 19v-6h6v6M3 19h18\"/>"};
+ICONES.informacoes = '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/>';
 const PAGINAS = [
   {id:"inicio",   href:"index.html",          nome:"Início",         barra:true},
   {id:"escola",   href:"escola.html",         nome:"A escola",       barra:true},
   {id:"eventos",  href:"eventos.html",        nome:"Eventos",        barra:true},
   {id:"linha",    href:"linha-do-tempo.html", nome:"Linha do tempo", barra:true},
   {id:"projetos", href:"projetos.html",       nome:"Projetos",       barra:true},
+  {id:"informacoes", href:"informacoes.html",  nome:"Informações",    barra:true},
   {id:"blog",     href:BLOG,                 nome:"Blog do EMTI",   externo:true}
 ];
 (function layout(){
@@ -143,16 +205,17 @@ function corpoPost(p, comAlunos) {
   const nota = p.nota ? `<div class="post-nota"><span class="script">${p.notaTitulo || ""}</span> ${p.nota}</div>` : "";
   const lista = comAlunos && p.alunos ? [...p.alunos].sort((a,b) => a.localeCompare(b,"pt-BR")) : null;
   const alunos = lista ? `<details class="alunos" open><summary>Alunos que farão o Simave <b>${lista.length}</b></summary><div class="alunos-busca"><input type="search" id="buscaAluno" placeholder="Buscar seu nome…" aria-label="Buscar aluno pelo nome" autocomplete="off"><small id="buscaInfo">${lista.length} nomes</small></div><ul id="listaAlunos">${lista.map(n => `<li>${n}</li>`).join("")}</ul></details>` : "";
-  let video = "";
-  if (p.video) {
-    const yt = p.video.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/);
-    video = `<div class="post-video-caixa${/youtube\.com\/shorts\//.test(p.video) ? " vertical" : ""}"><div class="post-video">${yt ? `<iframe src="https://www.youtube.com/embed/${yt[1]}" title="${esc(p.titulo)}" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>` : `<video src="${esc(p.video)}" controls playsinline preload="metadata"></video>`}</div>${yt ? `<a class="post-video-yt" href="https://youtu.be/${yt[1]}" target="_blank" rel="noopener">Não carregou? Assistir no YouTube ↗</a>` : ""}</div>`;
-  }
+  const vids = [].concat(p.video || []);
+  const videoHtml = v => {
+    const yt = v.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/);
+    return `<div class="post-video-caixa${/youtube\.com\/shorts\//.test(v) ? " vertical" : ""}"><div class="post-video">${yt ? `<iframe src="https://www.youtube.com/embed/${yt[1]}" title="${esc(p.titulo)}" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>` : `<video src="${esc(v)}" controls playsinline preload="metadata"></video>`}</div>${yt ? `<a class="post-video-yt" href="https://youtu.be/${yt[1]}" target="_blank" rel="noopener">Não carregou? Assistir no YouTube ↗</a>` : ""}</div>`;
+  };
+  const video = vids.map(videoHtml).join("");
   const carr = p.carrossel ? `${p.carrosselTitulo ? `<h3 class="carr-titulo">${p.carrosselTitulo}</h3>` : ""}<div class="carr"><div class="carr-trilho" tabindex="0" aria-label="Projetos da feira">${p.carrossel.map((c,i) => `<article class="carr-slide${c.img ? " tem-foto" : ""}"><span class="carr-num">${i+1}</span>${c.img ? `<img src="${esc(c.img)}" alt="Fotografia do projeto ${esc(c.titulo)}${c.turma ? `, da turma ${esc(c.turma)}` : ""}" width="960" height="1280" loading="${i < 2 ? "eager" : "lazy"}">` : ""}<div class="carr-txt">${c.turma ? `<span class="carr-turma">${c.turma}</span>` : ""}<h4>${c.titulo}</h4><p>${c.texto}</p></div></article>`).join("")}</div><div class="carr-nav"><button type="button" data-d="-1" aria-label="Projeto anterior">&#9664;</button><span class="carr-pos">1 / ${p.carrossel.length}</span><button type="button" data-d="1" aria-label="Próximo projeto">&#9654;</button></div></div>` : "";
   const slides = p.slides ? `${p.slidesTitulo ? `<h3 class="carr-titulo">${p.slidesTitulo}</h3>` : ""}<div class="carr"><div class="carr-trilho" tabindex="0" aria-label="Fotos da visita">${p.slides.map(([src,alt],i) => `<article class="carr-slide so-img"><img src="${esc(src)}" alt="${esc(alt)}" width="1080" height="1350" loading="${i < 2 ? "eager" : "lazy"}"></article>`).join("")}</div><div class="carr-nav"><button type="button" data-d="-1" aria-label="Foto anterior">&#9664;</button><span class="carr-pos">1 / ${p.slides.length}</span><button type="button" data-d="1" aria-label="Próxima foto">&#9654;</button></div></div>` : "";
   const fecho = p.fecho ? `<div class="post-texto post-fecho"><p>${p.fecho}</p></div>` : "";
   if (p.reportagem) return corpoReportagem(p, textos, slides, fecho, nota, comAlunos);
-  return `<div class="linha-topo"><span class="tag">${p.tag}</span><time datetime="${p.data}">${fmt(p.data)}</time></div><h2>${p.titulo}</h2>${p.video ? `<div class="post-duo">${paras}${video}</div>` : paras}${carr}${slides}${fecho}${itens}${nota}${alunos}`;
+  return `<div class="linha-topo"><span class="tag">${p.tag}</span><time datetime="${p.data}">${fmt(p.data)}</time></div><h2>${p.titulo}</h2>${vids.length > 1 ? `${paras}<div class="post-videos">${video}</div>` : vids.length ? `<div class="post-duo">${paras}${video}</div>` : paras}${carr}${slides}${fecho}${itens}${nota}${alunos}`;
 }
 
 
@@ -363,6 +426,19 @@ if ($("blogLista")) {
 }
 
 // Aparece ao rolar
+// Informações: descrição do site, foto e equipe
+if ($("infoSite")) {
+  const ini = n => n.trim().split(/\s+/).slice(0,2).map(w => w[0]).join("").toUpperCase();
+  const paras = infoSite.texto.length ? infoSite.texto.map(t => `<p>${t}</p>`).join("") : `<p class="info-vazio">A descrição deste site será publicada em breve.</p>`;
+  const foto = infoSite.foto
+    ? `<figure class="info-foto"><img src="${esc(infoSite.foto)}" alt="${esc(infoSite.fotoAlt)}" loading="lazy">${infoSite.fotoLegenda ? `<figcaption>${infoSite.fotoLegenda}</figcaption>` : ""}</figure>`
+    : `<figure class="info-foto vazia" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Foto em breve</span></figure>`;
+  $("infoSite").innerHTML = `<div class="sobre info-sobre"><div class="sobre-txt">${paras}</div>${foto}</div>`;
+  $("infoEquipe").innerHTML = equipe.length
+    ? equipe.map(e => `<li class="pessoa reveal">${e.foto ? `<img class="pessoa-foto" src="${esc(e.foto)}" alt="${esc(e.fotoAlt || "Foto de " + e.nome)}" loading="lazy">` : `<span class="pessoa-foto ini" aria-hidden="true">${esc(ini(e.nome))}</span>`}<div class="pessoa-corpo"><h3>${e.nome}</h3>${e.funcao || e.turma ? `<span class="pessoa-funcao">${[e.funcao, e.turma].filter(Boolean).join(" · ")}</span>` : ""}${e.texto ? `<p>${e.texto}</p>` : ""}</div></li>`).join("")
+    : `<li class="pessoa-vazia">Em breve você vai conhecer aqui quem trabalhou neste site.</li>`;
+}
+
 const rev = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("visivel"); rev.unobserve(e.target); } }), {threshold:.08});
 document.querySelectorAll(".reveal").forEach(el => rev.observe(el));
 
