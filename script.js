@@ -1,6 +1,15 @@
 // ====== CONTEÚDO (edite aqui) ======
 // Postagens: da mais recente para a mais antiga. Só a PRIMEIRA aparece em "Últimas notícias"; todas aparecem na Linha do tempo. A com feira:true também alimenta o texto da página Projetos.
 const postagens = [
+  {titulo:"Formatura do 5º ano: o fim de uma etapa e o começo de novos sonhos", data:"2026-12-09", tag:"Formatura",
+   texto:["Hoje é um dia muito especial, um dia de alegria, emoção e gratidão! Chegamos ao fim de uma etapa muito importante: a formatura do 5º ano.",
+          "Foram muitos momentos vividos, aprendizados, brincadeiras, amizades, desafios e conquistas que ficarão guardados para sempre em nossos corações.",
+          "Cada professor que passou por nossa caminhada deixou um pouquinho de si, ensinando não apenas matérias, mas também valores que levaremos para a vida.",
+          "Hoje nos despedimos de uma fase linda da nossa infância e nos preparamos para novos desafios, novas descobertas e novos sonhos.",
+          "Que essa formatura seja apenas o começo de uma longa jornada de sucesso! Parabéns a todos os formandos do 5º ano! Que nunca nos faltem motivos para sonhar, aprender e conquistar!"],
+   slidesTitulo:"Fotos da formatura",
+   slides:[["img/formatura-5-ano/foto-1.jpg", "Grupo de mulheres e um homem posam em pé, lado a lado, na quadra da escola, diante de um painel de céu estrelado com um menino de cabelos dourados e uma raposa, ao lado de um arco de balões azuis e vermelhos."]],
+   fecho:"O 5º ano termina, mas as lembranças e amizades ficarão para sempre! ❤️🎓"},
   {titulo:"Viagem pela história e cultura de Ouro Preto", data:"2026-12-04", tag:"Viagem escolar",
    texto:["A viagem escolar para Ouro Preto foi uma experiência muito especial, cheia de descobertas, diversão e aprendizado. Durante o passeio, tivemos a oportunidade de conhecer lugares históricos, igrejas com pinturas e arquiteturas impressionantes, além de visitar uma antiga mina e aprender mais sobre a mineração.",
           "Também conhecemos um pouco da cultura e da história da cidade, tornando o aprendizado ainda mais interessante. Além dos conhecimentos adquiridos, compartilhamos momentos de alegria e convivência com os colegas e professores.",
@@ -122,14 +131,14 @@ const games = [
 // Página Informações: descrição do site, foto e equipe. Deixe "" para mostrar o aviso "em breve".
 // foto: caminho de uma imagem em img/ (ex.: "img/informacoes/equipe.jpg") | fotoAlt: descrição da foto para leitores de tela
 const infoSite = {
-  titulo:"Sobre este site",
-  texto:["<strong>EMTI – Ensino Médio em Tempo Integral</strong>","O EMTI oferece uma educação mais completa, unindo as matérias tradicionais a atividades complementares. Seu objetivo é ampliar os conhecimentos, desenvolver habilidades, incentivar a autonomia e preparar os estudantes para os desafios do futuro, tanto na vida pessoal quanto profissional."],   // um texto por parágrafo, ex.: ["Este site foi criado para ...", "Aqui você encontra ..."]
+  titulo:"Sobre a escola",
+  texto:["A <strong>Escola Estadual Maria Vicência Brandão</strong> fica em Padre Fialho, Minas Gerais, e faz parte da SRE Manhuaçu. Nosso compromisso é educar para transformar e ensinar para a vida, com alunos, famílias e professores caminhando juntos.","Este site reúne o que acontece no dia a dia da escola: avisos, eventos, viagens, projetos e conquistas dos alunos. Ele é feito pelos próprios estudantes, que você conhece logo abaixo."],
   foto:"", fotoAlt:"", fotoLegenda:""
 };
 // Pessoas que trabalharam no site. Para incluir alguém, copie o bloco de exemplo, tire o // e preencha.
 // foto: opcional (sem foto aparecem as iniciais do nome) | fotoAlt: descrição da foto, se não for uma foto da pessoa | funcao: o que a pessoa fez, ex.: "Programação", "Textos", "Fotos"
 const equipe = [
-  {nome:"Caio Mendes de Souza", foto:"img/informacoes/caio.jpg",
+  {nome:"Caio Souza", foto:"img/informacoes/caio.jpg",
    texto:"Tenho 17 anos e sou uma pessoa tranquila, gosto de aproveitar meu tempo livre fazendo coisas que gosto. Às vezes, gosto de jogar bola, me divertir com os amigos e conhecer coisas novas. Também gosto de tecnologia e informática, principalmente programação. Sou uma pessoa que busca aprender coisas novas, melhorar minhas habilidades e construir um bom futuro."},
   {nome:"João Victor", foto:"img/informacoes/joao-victor.jpg", fotoAlt:"Midas, personagem do Fortnite, usado por João Victor como foto",
    texto:"Sou uma pessoa que gosta muito de aprender coisas novas e adquirir conhecimentos. Tenho interesse pelos estudos, pois acredito que a educação é importante para construir um futuro melhor. Nas horas vagas, gosto de jogar videogame, conhecer novos jogos e explorar o mundo dos games. Sou uma pessoa curiosa, gosto de tecnologia e estou sempre buscando aprender e desenvolver novas habilidades. Meu objetivo é crescer, conquistar meus sonhos e construir um futuro de sucesso."},
@@ -147,6 +156,7 @@ const equipe = [
    texto:"Sou uma pessoa determinada, criativa e curiosa. Gosto de aprender coisas novas, cuidar da minha aparência e deixar tudo com a minha personalidade. Tenho grandes planos para o futuro e procuro me dedicar aos estudos e aos meus objetivos. Também gosto de experimentar coisas novas e estou sempre buscando evoluir e descobrir mais sobre mim mesma."},
   {nome:"Samyla", foto:"img/informacoes/samyla.jpg",
    texto:"Sou uma pessoa curiosa, criativa, dedicada e sonhadora. Gosto de aprender coisas novas, descobrir minhas habilidades e transformar ideias em realidade. Sou esforçada, gosto de fazer tudo do meu jeito e estou sempre buscando melhorar e conquistar meus objetivos. 💗"},
+  {nome:"Gustavo"},
   // {nome:"Nome da pessoa", funcao:"O que fez no site", turma:"3º Ano EMTI", foto:"img/informacoes/nome.jpg",
   //  texto:"Descrição curta: o que a pessoa fez e aprendeu no projeto."},
 ];
@@ -155,6 +165,21 @@ const equipe = [
 const MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
 const fmt = iso => { const [a,m,d] = iso.split("-"); return `${d}/${m}/${a}`; };
 const $ = id => document.getElementById(id);
+// "Ler mais": mostra só o começo de um texto longo e deixa o resto a um clique (texto sem HTML)
+function lerMais(texto, lim) {
+  const t = String(texto);
+  if (t.length <= lim || t.includes("<")) return t;
+  let corte = t.lastIndexOf(" ", lim); if (corte < lim * 0.6) corte = lim;
+  return `<span class="lm-ini">${esc(t.slice(0, corte))}</span><span class="lm-pt">…</span><span class="lm-resto" hidden>${esc(t.slice(corte))}</span> <button type="button" class="lm-btn" aria-expanded="false">Ler mais</button>`;
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".lm-btn"); if (!b) return;
+  const p = b.parentNode, abre = b.getAttribute("aria-expanded") !== "true";
+  p.querySelector(".lm-resto").hidden = !abre;
+  p.querySelector(".lm-pt").hidden = abre;
+  b.setAttribute("aria-expanded", String(abre));
+  b.textContent = abre ? "Ler menos" : "Ler mais";
+});
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 // ===== Menu e rodapé (editar aqui vale para todas as páginas) =====
@@ -204,15 +229,15 @@ function corpoPost(p, comAlunos) {
   const itens = p.itens ? `<ul class="post-lista">${p.itens.map(([a,b]) => `<li><b>${a}</b>${b}</li>`).join("")}</ul>` : "";
   const nota = p.nota ? `<div class="post-nota"><span class="script">${p.notaTitulo || ""}</span> ${p.nota}</div>` : "";
   const lista = comAlunos && p.alunos ? [...p.alunos].sort((a,b) => a.localeCompare(b,"pt-BR")) : null;
-  const alunos = lista ? `<details class="alunos" open><summary>Alunos que farão o Simave <b>${lista.length}</b></summary><div class="alunos-busca"><input type="search" id="buscaAluno" placeholder="Buscar seu nome…" aria-label="Buscar aluno pelo nome" autocomplete="off"><small id="buscaInfo">${lista.length} nomes</small></div><ul id="listaAlunos">${lista.map(n => `<li>${n}</li>`).join("")}</ul></details>` : "";
+  const alunos = lista ? `<details class="alunos"><summary>Alunos que farão o Simave <b>${lista.length}</b></summary><div class="alunos-busca"><input type="search" id="buscaAluno" placeholder="Buscar seu nome…" aria-label="Buscar aluno pelo nome" autocomplete="off"><small id="buscaInfo">${lista.length} nomes</small></div><ul id="listaAlunos">${lista.map(n => `<li>${n}</li>`).join("")}</ul></details>` : "";
   const vids = [].concat(p.video || []);
   const videoHtml = v => {
     const yt = v.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/);
     return `<div class="post-video-caixa${/youtube\.com\/shorts\//.test(v) ? " vertical" : ""}"><div class="post-video">${yt ? `<iframe src="https://www.youtube.com/embed/${yt[1]}" title="${esc(p.titulo)}" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>` : `<video src="${esc(v)}" controls playsinline preload="metadata"></video>`}</div>${yt ? `<a class="post-video-yt" href="https://youtu.be/${yt[1]}" target="_blank" rel="noopener">Não carregou? Assistir no YouTube ↗</a>` : ""}</div>`;
   };
   const video = vids.map(videoHtml).join("");
-  const carr = p.carrossel ? `${p.carrosselTitulo ? `<h3 class="carr-titulo">${p.carrosselTitulo}</h3>` : ""}<div class="carr"><div class="carr-trilho" tabindex="0" aria-label="Projetos da feira">${p.carrossel.map((c,i) => `<article class="carr-slide${c.img ? " tem-foto" : ""}"><span class="carr-num">${i+1}</span>${c.img ? `<img src="${esc(c.img)}" alt="Fotografia do projeto ${esc(c.titulo)}${c.turma ? `, da turma ${esc(c.turma)}` : ""}" width="960" height="1280" loading="${i < 2 ? "eager" : "lazy"}">` : ""}<div class="carr-txt">${c.turma ? `<span class="carr-turma">${c.turma}</span>` : ""}<h4>${c.titulo}</h4><p>${c.texto}</p></div></article>`).join("")}</div><div class="carr-nav"><button type="button" data-d="-1" aria-label="Projeto anterior">&#9664;</button><span class="carr-pos">1 / ${p.carrossel.length}</span><button type="button" data-d="1" aria-label="Próximo projeto">&#9654;</button></div></div>` : "";
-  const slides = p.slides ? `${p.slidesTitulo ? `<h3 class="carr-titulo">${p.slidesTitulo}</h3>` : ""}<div class="carr"><div class="carr-trilho" tabindex="0" aria-label="Fotos da visita">${p.slides.map(([src,alt],i) => `<article class="carr-slide so-img"><img src="${esc(src)}" alt="${esc(alt)}" width="1080" height="1350" loading="${i < 2 ? "eager" : "lazy"}"></article>`).join("")}</div><div class="carr-nav"><button type="button" data-d="-1" aria-label="Foto anterior">&#9664;</button><span class="carr-pos">1 / ${p.slides.length}</span><button type="button" data-d="1" aria-label="Próxima foto">&#9654;</button></div></div>` : "";
+  const carr = p.carrossel ? `${p.carrosselTitulo ? `<h3 class="carr-titulo">${p.carrosselTitulo}</h3>` : ""}<div class="carr"><div class="carr-trilho" tabindex="0" aria-label="Projetos da feira">${p.carrossel.map((c,i) => `<article class="carr-slide${c.img ? " tem-foto" : ""}"><span class="carr-num">${i+1}</span>${c.img ? `<img src="${esc(c.img)}" alt="Fotografia do projeto ${esc(c.titulo)}${c.turma ? `, da turma ${esc(c.turma)}` : ""}" width="960" height="1280" loading="${i < 2 ? "eager" : "lazy"}">` : ""}<div class="carr-txt">${c.turma ? `<span class="carr-turma">${c.turma}</span>` : ""}<h4>${c.titulo}</h4><p>${lerMais(c.texto, 170)}</p></div></article>`).join("")}</div><div class="carr-nav"><button type="button" data-d="-1" aria-label="Projeto anterior">&#9664;</button><span class="carr-pos">1 / ${p.carrossel.length}</span><button type="button" data-d="1" aria-label="Próximo projeto">&#9654;</button></div></div>` : "";
+  const slides = p.slides ? `${p.slidesTitulo ? `<h3 class="carr-titulo">${p.slidesTitulo}</h3>` : ""}<div class="carr${p.slides.length === 1 ? " carr-um" : ""}"><div class="carr-trilho" tabindex="0" aria-label="Fotos da postagem">${p.slides.map(([src,alt],i) => `<article class="carr-slide so-img" style="--bg:url('${esc(src)}')"><img src="${esc(src)}" alt="${esc(alt)}" width="1080" height="1350" loading="${i < 2 ? "eager" : "lazy"}"></article>`).join("")}</div><div class="carr-nav"><button type="button" data-d="-1" aria-label="Foto anterior">&#9664;</button><span class="carr-pos">1 / ${p.slides.length}</span><button type="button" data-d="1" aria-label="Próxima foto">&#9654;</button></div></div>` : "";
   const fecho = p.fecho ? `<div class="post-texto post-fecho"><p>${p.fecho}</p></div>` : "";
   if (p.reportagem) return corpoReportagem(p, textos, slides, fecho, nota, comAlunos);
   return `<div class="linha-topo"><span class="tag">${p.tag}</span><time datetime="${p.data}">${fmt(p.data)}</time></div><h2>${p.titulo}</h2>${vids.length > 1 ? `${paras}<div class="post-videos">${video}</div>` : vids.length ? `<div class="post-duo">${paras}${video}</div>` : paras}${carr}${slides}${fecho}${itens}${nota}${alunos}`;
@@ -323,7 +348,7 @@ if ($("cntRobotica")) { $("cntRobotica").textContent = projetosTec.length; $("cn
 // Projetos tecnológicos: grade de cards (um card por projeto) com foto ampliável
 if ($("projTec")) {
   const lupa = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>';
-  $("projTec").innerHTML = projetosTec.map((p,i) => `<article class="pt-card reveal"><figure class="pt-foto"><button type="button" data-i="${i}" aria-label="Ampliar foto do projeto ${esc(p.nome)}"><img src="${esc(p.img)}" alt="Fotografia do projeto ${esc(p.nome)}, da turma ${esc(p.turma)}" width="960" height="1280" loading="${i < 3 ? "eager" : "lazy"}"></button><span class="pt-num">${String(i+1).padStart(2,"0")}</span><span class="pt-zoom">${lupa}</span></figure><div class="pt-corpo"><span class="pt-turma">${p.turma}</span><h3>${p.nome}</h3><p>${p.resumo}</p></div></article>`).join("");
+  $("projTec").innerHTML = projetosTec.map((p,i) => `<article class="pt-card reveal"><figure class="pt-foto"><button type="button" data-i="${i}" aria-label="Ampliar foto do projeto ${esc(p.nome)}"><img src="${esc(p.img)}" alt="Fotografia do projeto ${esc(p.nome)}, da turma ${esc(p.turma)}" width="960" height="1280" loading="${i < 3 ? "eager" : "lazy"}"></button><span class="pt-num">${String(i+1).padStart(2,"0")}</span><span class="pt-zoom">${lupa}</span></figure><div class="pt-corpo"><span class="pt-turma">${p.turma}</span><h3>${p.nome}</h3><p>${lerMais(p.resumo, 150)}</p></div></article>`).join("");
   const lb = $("ptLb");
   $("projTec").addEventListener("click", e => {
     const b = e.target.closest("button[data-i]"); if (!b || !lb.showModal) return;
@@ -435,7 +460,7 @@ if ($("infoSite")) {
     : `<figure class="info-foto vazia" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Foto em breve</span></figure>`;
   $("infoSite").innerHTML = `<div class="sobre info-sobre"><div class="sobre-txt">${paras}</div>${foto}</div>`;
   $("infoEquipe").innerHTML = equipe.length
-    ? equipe.map(e => `<li class="pessoa reveal">${e.foto ? `<img class="pessoa-foto" src="${esc(e.foto)}" alt="${esc(e.fotoAlt || "Foto de " + e.nome)}" loading="lazy">` : `<span class="pessoa-foto ini" aria-hidden="true">${esc(ini(e.nome))}</span>`}<div class="pessoa-corpo"><h3>${e.nome}</h3>${e.funcao || e.turma ? `<span class="pessoa-funcao">${[e.funcao, e.turma].filter(Boolean).join(" · ")}</span>` : ""}${e.texto ? `<p>${e.texto}</p>` : ""}</div></li>`).join("")
+    ? equipe.map(e => `<li class="pessoa reveal">${e.foto ? `<img class="pessoa-foto" src="${esc(e.foto)}" alt="${esc(e.fotoAlt || "Foto de " + e.nome)}" loading="lazy">` : `<span class="pessoa-foto ini" aria-hidden="true">${esc(ini(e.nome))}</span>`}<div class="pessoa-corpo"><h3>${e.nome}</h3>${e.funcao || e.turma ? `<span class="pessoa-funcao">${[e.funcao, e.turma].filter(Boolean).join(" · ")}</span>` : ""}${e.texto ? `<p class="bio">${lerMais(e.texto, 150)}</p>` : ""}</div></li>`).join("")
     : `<li class="pessoa-vazia">Em breve você vai conhecer aqui quem trabalhou neste site.</li>`;
 }
 
