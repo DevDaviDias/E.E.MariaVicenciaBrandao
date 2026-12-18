@@ -1,6 +1,20 @@
 // ====== CONTEÚDO (edite aqui) ======
 // Postagens: da mais recente para a mais antiga. Só a PRIMEIRA aparece em "Últimas notícias"; todas aparecem na Linha do tempo. A com feira:true também alimenta o texto da página Projetos.
 const postagens = [
+  {titulo:"Formatura 2026: uma noite de luz, emoção e conquistas", data:"2026-12-11", tag:"Formatura",
+   texto:["No dia 11 de dezembro, a quadra da escola se transformou em salão de gala para uma noite que ficará guardada para sempre na memória de cada formando.",
+          "Foi uma celebração de emoção, orgulho e gratidão, que reuniu formandos, professores, equipe escolar e famílias para comemorar anos de estudo, esforço e superação.",
+          "A luz acesa nesta noite é só o começo: que ela ilumine cada passo da caminhada de vocês. Parabéns, formandos! 🕯️🎓"],
+  reportagem:true,
+  hero:["img/formatura-2026/hero.jpg","Formandos lado a lado no palco, vestidos de azul-marinho e preto, diante de cortinas brancas e arranjos de flores brancas.","Os formandos reunidos no palco, no início da cerimônia."],
+  galerias:[
+   {titulo:"Uma noite de gala", legenda:"A quadra foi decorada com flores brancas, balões espelhados e muito azul.", fotos:[["img/formatura-2026/palco.jpg","Palco montado na quadra, com arranjo de flores brancas, bandeiras ao fundo e um orador ao microfone.","O palco da cerimônia."],["img/formatura-2026/plateia.jpg","Formandos e convidados sentados em cadeiras azuis, de vestidos e ternos, sob a cobertura da quadra.","Famílias e convidados lotaram a quadra."]]},
+   {titulo:"A entrada dos formandos", texto:"A cerimônia começou com a entrada dos formandos, aplaudidos por familiares, professores e amigos. Cada passo pelo corredor foi o resultado de uma trajetória construída com dedicação.", fotos:[["img/formatura-2026/entrada-plateia.jpg","Formandos e convidados sentados em cadeiras azuis acompanhando a cerimônia, com o palco e as flores ao fundo.","A plateia acompanhando cada momento."]], video:["img/formatura-2026/entrada-formandos.mp4","img/formatura-2026/entrada-formandos.jpg","A entrada dos formandos."]},
+   {titulo:"A cerimônia das velas", texto:"O momento mais simbólico da noite foi a cerimônia das velas. A luz passou de mão em mão até iluminar todo o palco: um gesto que representa o conhecimento, a caminhada compartilhada e os sonhos que seguem acesos.", fotos:[["img/formatura-2026/velas-1.jpg","Formandos de pé, lado a lado, segurando velas acesas diante das cortinas brancas do palco.","Cada vela, um sonho aceso."],["img/formatura-2026/velas-2.jpg","Formandos em fila com velas acesas na penumbra, vistos por trás do público.","A luz das velas tomou conta da quadra."]], video:["img/formatura-2026/cerimonia-velas.mp4","img/formatura-2026/cerimonia-velas.jpg","O acender das velas."]}
+   // JANTAR (15/12): quando as fotos chegarem, colar aqui uma galeria nova, com vírgula antes:
+   // {titulo:"O jantar de confraternização", texto:"...", fotos:[["img/formatura-2026/jantar-1.jpg","descrição da foto","legenda"]]}
+  ],
+  momento:["img/formatura-2026/momento.jpg","Seis pessoas posam juntas no palco, diante de cortinas prateadas, folhagens e um arranjo de flores brancas.","Um registro para guardar da noite."]},
   {titulo:"Formatura do 5º ano: o fim de uma etapa e o começo de novos sonhos", data:"2026-12-09", tag:"Formatura",
    texto:["Hoje é um dia muito especial, um dia de alegria, emoção e gratidão! Chegamos ao fim de uma etapa muito importante: a formatura do 5º ano.",
           "Foram muitos momentos vividos, aprendizados, brincadeiras, amizades, desafios e conquistas que ficarão guardados para sempre em nossos corações.",
@@ -246,9 +260,9 @@ function corpoPost(p, comAlunos) {
 
 // Publicação em formato de reportagem: título e texto centralizados, foto de abertura, galerias e vídeo entre os parágrafos
 function corpoReportagem(p, textos, slides, fecho, nota, completo) {
-  if (!completo) return `${p.videoVertical ? videoRep(p.videoVertical) : ""}${slides}`;
   const fig = ([src,alt,leg], cls="") => `<figure class="rep-fig ${cls}"><button type="button" class="rep-zoom" data-zoom="${esc(src)}" data-alt="${esc(alt)}" aria-label="Ampliar foto: ${esc(alt)}"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></button>${leg ? `<figcaption>${leg}</figcaption>` : ""}</figure>`;
-  const gal = g => `<section class="rep-galeria"><h3>${g.titulo}</h3><p class="rep-leg">${g.legenda}</p><div class="rep-grade n${g.fotos.length}">${g.fotos.map(f => fig(f)).join("")}</div></section>`;
+  const gal = g => `<section class="rep-galeria"><h3>${g.titulo}</h3>${g.texto ? `<p class="rep-gtexto">${g.texto}</p>` : ""}${g.legenda ? `<p class="rep-leg">${g.legenda}</p>` : ""}${g.fotos && g.fotos.length ? `<div class="rep-grade n${g.fotos.length}">${g.fotos.map(f => fig(f)).join("")}</div>` : ""}${g.video ? videoRep(g.video) : ""}</section>`;
+  if (!completo) return p.slides || p.videoVertical ? `${p.videoVertical ? videoRep(p.videoVertical) : ""}${slides}` : (p.galerias||[]).map(gal).join("");
   const [lead, ...resto] = textos;
   return `<div class="rep"><header class="rep-topo"><div class="linha-topo"><span class="tag">${p.tag}</span><time datetime="${p.data}">${fmt(p.data)}</time></div><h2>${p.titulo}</h2></header>
   ${p.hero ? fig(p.hero, "rep-hero") : ""}
@@ -321,7 +335,7 @@ if ($("post")) {
 
 // Linha do tempo (todas as postagens; as que têm carrossel abrem completas ao clicar)
 if ($("linha")) $("linha").innerHTML = postagens.map(p =>
-  `<li><time datetime="${p.data}">${fmt(p.data)}</time><h3>${p.titulo}</h3><p>${[].concat(p.texto)[0].replace(/<[^>]+>/g,"")}</p>${p.carrossel || p.slides ? `<details class="mais"><summary>Ver publicação completa</summary><div class="mais-corpo">${corpoPost(p, false)}</div></details>` : ""}</li>`).join("");
+  `<li><time datetime="${p.data}">${fmt(p.data)}</time><h3>${p.titulo}</h3><p>${[].concat(p.texto)[0].replace(/<[^>]+>/g,"")}</p>${p.carrossel || p.slides || p.reportagem ? `<details class="mais"><summary>Ver publicação completa</summary><div class="mais-corpo">${corpoPost(p, false)}</div></details>` : ""}</li>`).join("");
 
 // Carrossel: botões e contador (funciona em qualquer carrossel da página)
 document.addEventListener("click", e => {
